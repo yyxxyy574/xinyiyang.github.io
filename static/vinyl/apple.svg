@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 180">
+<defs>
+ <g id="plate"><circle cy="3" r="50" fill="#3c4d41" opacity=".16"/><circle r="50" fill="#fffdf4"/>
+ <circle r="40" fill="#f6f2e7" stroke="#d8d8cd"/><circle r="46" stroke="#97b0a4" fill="none"/></g>
+ <g id="slice"><path d="M-28 0A29 16 0 0 0 28 0Z" fill="#ce422a"/><path d="M-28 0Q-1 22 28 0Z" fill="#ffe3a3"/><path d="M-6 2Q-4 9 1 3Z" fill="#704124"/></g>
+</defs>
+<path fill="#dce6db" d="M0 0h250v180H0Z"/>
+<path fill="#c4d6c6" d="M0 0h68L20 180H0Z M76 0h7L35 180h-7Z"/>
+<use href="#plate" x="67" y="90"/><use href="#plate" x="183" y="90"/>
+<path fill="#c63d26" d="M67 71C25 50 39 112 54 116Q67 113 79 116C99 105 107 53 67 71"/>
+<path d="M67 71Q64 50 89 54Q85 71 67 71" fill="#33644c"/>
+<path d="M67 74l-6-17" stroke="#563926" stroke-width="4"/>
+<path d="M48 87Q47 78 53 76" stroke="#ffb488" stroke-width="4" stroke-linecap="round" fill="none"/>
+<g transform="translate(183 87) rotate(-27)"><use href="#slice" y="-19"/><use href="#slice"/><use href="#slice" y="19"/></g>
+</svg>
